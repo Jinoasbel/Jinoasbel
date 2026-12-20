@@ -24,16 +24,16 @@ Over time, I explored different programming languages, computer architectures, o
 ***I always enjoyed understanding how things work, building things from scratch, breaking them, fixing them, and finding better ways to do them. And here I am.***
 
 ---
-<img src = "./Resources/vs code.png" width = 50 >
-<img src = "./Resources/git.png" width = 50 >
-<img src = "./Resources/github.png" width = 50 >
+<img src = "./Resources/Vs Code.png" width = 50 >
+<img src = "./Resources/Git.png" width = 50 >
+<img src = "./Resources/Github.png" width = 50 >
 <img src = "./Resources/C++.png" width = 50 >
 <img src = "./Resources/C.png" width = 50 >
-<img src = "./Resources/java.png" width = 60 >
-<img src = "./Resources/python.png" width = 50 >
-<img src = "./Resources/mongo db.png" width = 50 >
-<img src = "./Resources/mysql.png" width = 60 >
-<img src = "./Resources/CMake.png" width = 50 >
+<img src = "./Resources/Java.png" width = 60 >
+<img src = "./Resources/Python.png" width = 50 >
+<img src = "./Resources/Mongo DB.png" width = 50 >
+<img src = "./Resources/MySQL.png" width = 60 >
+<img src = "./Resources/Cmake.png" width = 50 >
 
 ---
 
