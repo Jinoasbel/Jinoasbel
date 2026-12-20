@@ -1,21 +1,68 @@
-<!--
-Should have a banner over here which should consist of
-Hello, Welcome abord or Hey there
-I'm Asbel Jino 
-e-mail asbeljino@yahoo.com
--->
-Hello! I'm Asbel Jino, an Engineering Graduate in Computer Science
+# Hello, World!
 
-A short story on how I ended up in here, as a kid I was always fascinated about technology more precisely computer science. Somehow I ended up having a computer in my 6th Grade, It started with movies and I have no idea on what to do with it then out of curiosity started disassembling the device, surfing over web and even downloading from sketchy websites which ended up having my entire system and stored files were corrupted tried several things for that age and I couldn't do anything hence the movie era ended. To fix my device I bought a pen-drive burnt a Windows ISO and booted which made me very curious about the computer. Then I started with HTML assuming it was a programming language back then, It was very cool making the screen do what I want. later I realized I was counting drops of water from sea, Then I suddenly tried C++ it was fantastic, no it wasn't I don't understand a thing, I was exposed several other programming languages, computer architectures, operating systems and suddenly everything makes sense. I loved what I do and here I am 
+**EXPLORE | EXECUTE | EVOLVE**
 
-Tools and Software's I do use
-Git/ github
-Java
-Python
-C++/C
+<img src="./Resources/Banner Github Profile.png" alt="ASBEL JINO, Computer Science Engineer" width="100%">
 
+### A little story about how I ended up here...
+<div align = "justify">
+My fascination with technology started long before I knew what Computer Science actually is.
 
-I'm very much flexible, adaptive and I am kind of a perfectionist at doing things I love
-Currently Learning Rust
-Searching for a Job
-mail me at asbeljino@yahoo.com
+Back in sixth grade, I somehow got my hands on a computer. Initially, it was all about movies and entertainment. But eventually curiousity took over. I started exploring the system, browsing the internet, downloading questionable files, and occasionally breaking things I had no idea how to fix.
+
+At some point, I managed to corrupt the entire system and its stored files. After several unsuccessful attempts, I was finally able to re-install the operating system.
+Ironically, breaking my computer was one of the things that made me more interested in understanding it.
+
+I started experimenting with HTML, assuming it was a programming language back then. Making a screen display exactly what I wanted felt incredible. Eventually, I realised that there was more things to learn, and I had barely dipped my toes into it.
+
+Then came C++. It was fascinating, although initially, I barely understood what was happening.
+
+Over time, I explored different programming languages, computer architectures, operating systems, and the underlying mechanisms that make computers work. Eventually, several seemingly unrelated concepts started connecting, and that was when I realized how much I love this field.
+
+</div>
+
+***I always enjoyed understanding how things work, building things from scratch, breaking them, fixing them, and finding better ways to do them. And here I am.***
+
+---
+<img src = "./Resources/vs code.png" width = 50 >
+<img src = "./Resources/git.png" width = 50 >
+<img src = "./Resources/github.png" width = 50 >
+<img src = "./Resources/C++.png" width = 50 >
+<img src = "./Resources/C.png" width = 50 >
+<img src = "./Resources/java.png" width = 60 >
+<img src = "./Resources/python.png" width = 50 >
+<img src = "./Resources/mongo db.png" width = 50 >
+<img src = "./Resources/mysql.png" width = 60 >
+<img src = "./Resources/CMake.png" width = 50 >
+
+---
+
+### Currently Exploring
+Rust Programming
+Deep Learning Architectures
+Artificial Speech Generation
+Hardware Constrained Inference Deployment
+Low-level software development
+
+### Something I'm Proud of
+I'm naturally curious and prefer understanding how things work rather than accepting them as abstract concepts with a highly adaptable and flexible nature, guided by one principle - to be better than yesterday.
+
+### Open to Opportunities
+
+Currently looking for jobs/internships in ***Software Engineering, AI/ML Engineering and Development***.
+
+<p align="center">
+  You can reach me through:
+</p>
+
+---
+<p align="center">
+  <a href="mailto:asbeljino@yahoo.com">
+    <img src="./Resources/Mail.png" alt="asbeljino@yahoo.com" width="40">
+  </a>
+
+  <a href="https://www.linkedin.com/in/asbel-jino-835851300/" target="_blank">
+    <img src="./Resources/LinkedIn.png" alt="Asbel Jino at Linkedin" width="40">
+  </a>
+</p>
+
